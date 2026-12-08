@@ -50,7 +50,7 @@ for src in sources:
             desc = clean(val("description") or val("summary", "http://www.w3.org/2005/Atom") or val("content", "http://www.w3.org/2005/Atom"))
             date_raw = val("pubDate") or val("published", "http://www.w3.org/2005/Atom") or val("updated", "http://www.w3.org/2005/Atom")
             dt = parse_date(date_raw)
-            if (datetime.now(timezone.utc) - dt).total_seconds() > 14 * 86400:
+            if (datetime.now(timezone.utc) - dt).total_seconds() > 30 * 86400:
                 continue
             if title and link:
                 items.append({

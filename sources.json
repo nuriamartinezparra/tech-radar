@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "name": "Android Developers Blog",
+      "url": "https://android-developers.googleblog.com/feeds/posts/default?alt=rss",
+      "category": "android"
+    },
+    {
+      "name": "Android Developers updates",
+      "url": "https://developer.android.com/feeds/androidx-release-notes.xml",
+      "category": "android"
+    },
+    {
+      "name": "JetBrains Kotlin Blog",
+      "url": "https://blog.jetbrains.com/kotlin/feed/",
+      "category": "android"
+    },
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "category": "ai"
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "ai"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "category": "ai"
+    },
+    {
+      "name": "Google Developers Blog",
+      "url": "https://developers.googleblog.com/feeds/posts/default?alt=rss",
+      "category": "mix"
+    },
+    {
+      "name": "Apple Developer News",
+      "url": "https://developer.apple.com/news/rss/news.rss",
+      "category": "ios"
+    },
+    {
+      "name": "Swift.org Blog",
+      "url": "https://swift.org/blog/rss.xml",
+      "category": "ios"
+    },
+    {
+      "name": "Apple Machine Learning Research",
+      "url": "https://machinelearning.apple.com/rss.xml",
+      "category": "iosmix"
+    }
+  ]
+}

@@ -42,13 +42,28 @@
     },
     {
       "name": "Swift.org Blog",
-      "url": "https://swift.org/blog/rss.xml",
+      "url": "https://www.swift.org/atom.xml",
       "category": "ios"
     },
     {
       "name": "Apple Machine Learning Research",
       "url": "https://machinelearning.apple.com/rss.xml",
       "category": "iosmix"
+    },
+    {
+      "name": "Apple Developer Releases",
+      "url": "https://developer.apple.com/news/releases/rss/releases.rss",
+      "category": "ios"
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "category": "ai"
+    },
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/rss/",
+      "category": "ai"
     }
   ]
 }

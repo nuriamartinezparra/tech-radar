@@ -67,7 +67,7 @@ for src in sources:
     except Exception as exc:
         print("No se pudo leer", src["name"], ":", exc)
 
-# Deduplicate by normalized title and sort by publication date.
+# Deduplicate by normalized title, then build a balanced candidate pool.
 seen = set()
 unique = []
 for item in items:
@@ -76,7 +76,32 @@ for item in items:
         seen.add(key)
         unique.append(item)
 unique.sort(key=lambda item: item["published_at"], reverse=True)
-unique = unique[:60]
+
+# Interleave categories so one prolific RSS source cannot occupy the whole Gemini input.
+buckets = {category: [] for category in ("ai", "android", "mix", "ios", "iosmix")}
+for item in unique:
+    buckets.setdefault(item["category"], []).append(item)
+balanced = []
+source_counts = {}
+while len(balanced) < 75:
+    added = False
+    for category in ("ai", "android", "ios", "iosmix", "mix"):
+        for candidate in buckets.get(category, []):
+            if candidate in balanced:
+                continue
+            source = candidate["source"]
+            if source_counts.get(source, 0) >= 8:
+                continue
+            balanced.append(candidate)
+            source_counts[source] = source_counts.get(source, 0) + 1
+            added = True
+            break
+        if len(balanced) >= 75:
+            break
+    if not added:
+        break
+unique = balanced
+print("Candidatas recopiladas:", len(unique), "| por categoría:", {k: sum(1 for x in unique if x["category"] == k) for k in buckets})
 
 def enrich_with_gemini(candidates):
     api_key = __import__("os").environ.get("GEMINI_API_KEY")
@@ -97,9 +122,12 @@ def enrich_with_gemini(candidates):
     prompt = (
         "Eres el editor de TECH RADAR, un radar tecnológico en español. "
         "Analiza exclusivamente la información proporcionada; no inventes datos, fechas, cifras, "
-        "funciones ni consecuencias. Selecciona como máximo las 10 noticias más relevantes para "
-        "desarrolladores y personas interesadas en IA, Android e iOS. Descarta duplicados, publicidad "
-        "vacía y temas que no aporten valor. Conserva noticias importantes aunque sean investigación. "
+        "funciones ni consecuencias. Selecciona hasta 10 noticias relevantes para desarrolladores y personas "
+        "interesadas en IA, Android e iOS. Reparte la selección entre las áreas disponibles: intenta incluir "
+        "noticias de IA general, Android, IA + Android, iOS e IA + iOS cuando haya candidatas válidas; evita "
+        "que una sola fuente o categoría monopolice el resultado (máximo 3 por categoría y 2 por fuente, "
+        "salvo que no existan alternativas relevantes). No descartes noticias válidas de Apple o de IA solo "
+        "por ser menos numerosas. Descarta duplicados, publicidad vacía y temas sin valor. Conserva investigación. "
         "Asigna exactamente una categoría: ai (IA general), android (desarrollo Android), mix (IA + Android), "
         "ios (desarrollo iOS) o iosmix (IA + iOS). Devuelve SOLO JSON válido con esta estructura: "
         '{"items":[{"id":0,"include":true,"category":"ai","summary":"Resumen claro en español, 2-3 frases.",'
@@ -133,7 +161,8 @@ def enrich_with_gemini(candidates):
             if not row or not row.get("include"):
                 continue
             item = dict(original)
-            item["category"] = row.get("category") if row.get("category") in {"ai", "android", "mix", "ios", "iosmix"} else original["category"]
+            # Keep the dedicated source lanes intact; Gemini may refine only the broad Google Developers lane.
+            item["category"] = original["category"] if original["category"] in {"ai", "android", "ios", "iosmix"} else (row.get("category") if row.get("category") in {"ai", "android", "mix", "ios", "iosmix"} else original["category"])
             for field in ("summary", "what_happened", "why", "who_affected", "practical", "type"):
                 value = row.get(field)
                 if isinstance(value, str) and value.strip():

@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "15 6 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update.yml"
+      - "scripts/update_feed.py"
+      - "sources.json"
 permissions:
   contents: write
 jobs:

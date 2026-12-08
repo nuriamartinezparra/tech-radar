@@ -115,7 +115,7 @@ def enrich_with_gemini(candidates):
         "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}
     }
     request = urllib.request.Request(
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent",
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
         data=json.dumps(body).encode("utf-8"),
         headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
         method="POST"

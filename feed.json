@@ -1,14 +1,14 @@
 {
-  "updated_at": "16/12/2026 17:19",
+  "updated_at": "17/12/2026 13:15",
   "items": [
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Consulta la publicación original para conocer los detalles.",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
       "why": "",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "date": "16/12/2026",
-      "published_at": "2026-12-16T16:00:35+00:00",
-      "source": "Google DeepMind Blog",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "date": "17/12/2026",
+      "published_at": "2026-12-17T04:53:24+00:00",
+      "source": "TechCrunch AI",
       "category": "ai",
       "type": "RSS"
     },
@@ -35,34 +35,34 @@
       "type": "RSS"
     },
     {
-      "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
-      "summary": "We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorithm knows G and S but does not have access to any additional samples from D. This formulation captures classical missing mass, the data-dependent targets of adaptive data analysis and post-selection inference, and the test error of a data-trained predictor, whose estimation was recently studied by Gastpar et al. (2024a,b). Within this framework we examine the two classical…",
+      "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+      "summary": "Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a separate training stage before adapting the diffusion backbone. We introduce PhotoPeel, which adapts a pretrained diffusion transformer for multi-layer decomposition while keeping its original RGB-VAE frozen. Representing each foreground alpha matte as a grayscale image allows the same VAE to…",
       "why": "",
-      "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
-      "date": "10/12/2026",
-      "published_at": "2026-12-10T00:00:00+00:00",
+      "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+      "date": "16/12/2026",
+      "published_at": "2026-12-16T00:00:00+00:00",
       "source": "Apple Machine Learning Research",
       "category": "iosmix",
       "type": "RSS"
     },
     {
-      "title": "Catch token misuse with Agent Anomaly Detection",
-      "summary": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+      "title": "On-device structured decisions in Google AI Edge Gallery",
+      "summary": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.",
       "why": "",
-      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
-      "date": "16/12/2026",
-      "published_at": "2026-12-16T17:19:37.558960+00:00",
+      "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+      "date": "17/12/2026",
+      "published_at": "2026-12-17T13:15:15.351604+00:00",
       "source": "Google Developers Blog",
       "category": "mix",
       "type": "RSS"
     },
     {
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
       "why": "",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "date": "16/12/2026",
-      "published_at": "2026-12-16T15:54:58+00:00",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "date": "17/12/2026",
+      "published_at": "2026-12-17T01:09:22+00:00",
       "source": "TechCrunch AI",
       "category": "ai",
       "type": "RSS"
@@ -90,10 +90,10 @@
       "type": "RSS"
     },
     {
-      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
-      "summary": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model’s pretrained features already suffice and need only supervision. We present Knack (Qwen3.5-0.8B), which learns online while serving inputs with no human labels. System 1 fetches 50 candidates from a frozen layer-7 bank, aligns them via a contextualizer, and ranks all 50 in one pass, while an asynchronous teacher labels a shift-aware subset…",
+      "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+      "summary": "We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorithm knows G and S but does not have access to any additional samples from D. This formulation captures classical missing mass, the data-dependent targets of adaptive data analysis and post-selection inference, and the test error of a data-trained predictor, whose estimation was recently studied by Gastpar et al. (2024a,b). Within this framework we examine the two classical…",
       "why": "",
-      "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+      "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
       "date": "10/12/2026",
       "published_at": "2026-12-10T00:00:00+00:00",
       "source": "Apple Machine Learning Research",
@@ -101,12 +101,12 @@
       "type": "RSS"
     },
     {
-      "title": "Longitudinal simulations for evaluating AI health agents",
-      "summary": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
+      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+      "summary": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.",
       "why": "",
-      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
-      "date": "16/12/2026",
-      "published_at": "2026-12-16T17:19:37.558950+00:00",
+      "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+      "date": "17/12/2026",
+      "published_at": "2026-12-17T13:15:15.351598+00:00",
       "source": "Google Developers Blog",
       "category": "mix",
       "type": "RSS"
